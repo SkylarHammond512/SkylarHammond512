@@ -12,6 +12,12 @@ My second monitor cracked, and part of every fullscreen video ended up under the
 
 It's written in C# and talks to Windows directly, with no outside packages. The idea, the decisions and the testing on real hardware are mine, and the code was written with AI tools (Claude).
 
+## [Liquid Motion](https://github.com/SkylarHammond512/liquid-motion)
+
+A guided exercise timer that runs in your browser, with a drawing for each move, 20 ready-made stretch routines and 200 moves to add. **[Try it here](https://skylarhammond512.github.io/liquid-motion/)**, with nothing to install.
+
+I made it so two people at home could each run a whole routine without watching the screen. It's plain JavaScript with no framework. The idea and the decisions are mine, and the code was written with AI tools (Claude).
+
 ## [Bootcamp projects](https://github.com/SkylarHammond512/bootcamp-projects-2023)
 
 Seven JavaScript projects I wrote in 2023 for the UT Austin full-stack bootcamp. In December 2026 I went back and fixed four of them, with AI help.
