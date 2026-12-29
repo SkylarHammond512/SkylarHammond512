@@ -10,7 +10,7 @@ My second monitor cracked, and part of every fullscreen video ended up under the
 
 *My cracked monitor, with a fullscreen video fitted into the good part.*
 
-It's written in C# and talks to Windows directly, with no outside packages. The idea, the decisions and the testing on real hardware are mine, and I wrote the code with AI tools (Claude).
+It's written in C# and talks to Windows directly, with no outside packages. The idea, the decisions and the testing on real hardware are mine, and the code was written with AI tools (Claude).
 
 ## [Bootcamp projects](https://github.com/SkylarHammond512/bootcamp-projects-2023)
 
